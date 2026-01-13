@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #0f0f0f;
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #000, #1a1a1a);
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+/* BOTONES */
+.btn {
+  display: inline-block;
+  padding: 14px 30px;
+  background: #00ff88;
+  color: #000;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 30px;
+}
+
+.btn.small {
+  padding: 10px 22px;
+  font-size: 0.9rem;
+}
+
+/* BENEFICIOS */
+.beneficios {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px 20px;
+  background: #141414;
+}
+
+.box {
+  background: #1f1f1f;
+  padding: 20px;
+  border-radius: 14px;
+  font-weight: bold;
+}
+
+/* PRODUCTOS */
+.productos {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.producto {
+  max-width: 400px;
+  margin: 30px auto 0;
+  background: #1a1a1a;
+  padding: 30px;
+  border-radius: 18px;
+}
+
+/* MAYORISTAS */
+.mayoristas {
+  text-align: center;
+  padding: 80px 20px;
+  background: #141414;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 30px;
+  font-size: 0.9rem;
+  opacity: 0.7;
+}
+
+/* CONTACTO FIJO */
+.contacto-fijo {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contacto-fijo a {
+  background: #00ff88;
+  color: #000;
+  padding: 12px 18px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 0 15px rgba(0,255,136,0.4);
+}
+
+/* IMAGEN PRODUCTO */
+.producto img {
+  width: 100%;
+  max-width: 260px;
+  margin-bottom: 20px;
+}
